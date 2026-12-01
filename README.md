@@ -809,6 +809,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | [**MMO Games**](https://www.mmobomb.com/api) | MMO Games database, news and giveaways. | **N/A** |
 | [**RAWG**](https://rawg.io/apidocs) | Open video game database. Find games by platform, genre, company or find game developers, stores, publishers and many more. | **N/A** |
 | [**Riot Games**](https://developer.riotgames.com/) | Riot Games game information API | **N/A** |
+| [**TypeMatchup**](https://www.typematchup.org/openapi.json) | Look up Pokémon by name and calculate type effectiveness against one or two defending types. | ![Open Source](https://raw.githubusercontent.com/abhishekbanthia/Public-APIs/master/opensource.png "Open Source") |
 
 [⬆ Back to Table of Contents](#table-of-contents)
 ### Weather
