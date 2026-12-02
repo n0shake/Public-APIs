@@ -382,6 +382,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | --- | ----------- | ---- |
 | [**BlockScore**](https://docs.blockscore.com/) | A real-time API for verifying an identity by name, address, date of birth, and social security number. | **Unknown** |
 | [**Cognito**](https://cognitohq.com/docs) | A powerful API for verifying and retrieving identity information. Can take a customer's cellphone number and return name, address history, full SSN, and date of birth. | **N/A** |
+| [**Sirenic**](https://api.sirenic.eu/en/api) | Verify French and European companies from the official registers: identity, officers, filed accounts, KYB files, sanctions screening, VAT and IBAN checks. Free API key with 150 calls a month. | **N/A** |
 | [**Whitepages Pro**](https://pro.whitepages.com/) | Global Identity Verification API. Get a clearer picture of your customer. Instantly know if a name, address, phone number, email, and IP all belong to the same person. Every country in the world is supported. | 💸 |
 
 [⬆ Back to Table of Contents](#table-of-contents)
