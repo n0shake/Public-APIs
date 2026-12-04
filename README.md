@@ -778,6 +778,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | [**Lyft**](https://www.lyft.com/developers) | Get real-time ETAs, availability, price estimates, ride status through the Lyft API. | **N/A** |
 | [**Postmen**](https://docs.postmen.com/) | Add shipping capability of FedEx, UPS, DHL, USPS and over 40 carriers worldwide. | **N/A** |
 | [**Ola**](https://developers.olacabs.com/) | Help your users find, book and track Ola rides with ease. Ola is India’s most popular cab booking app with availability of rides in more than 100 cities across India. | **N/A** |
+| [**SkyLink API**](https://skylinkapi.com/docs/) | ADS-B aircraft positions, flight status, METAR and TAF weather, NOTAMs and airport data in one versioned API. | 💸 |
 | [**Uber**](https://developer.uber.com/) | Uber provides API for customizing trip experiences, requesting rides, powering logistics, creating bots and so much more. | **N/A** |
 
 [⬆ Back to Table of Contents](#table-of-contents)
