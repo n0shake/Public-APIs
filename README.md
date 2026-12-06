@@ -757,6 +757,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | [**OpenLigaDB API**](https://www.openligadb.de/) | Provides sports data, especially football (soccer) league information. | ![Open Source](https://raw.githubusercontent.com/abhishekbanthia/Public-APIs/master/opensource.png "Open Source") |
 | [**Roanuz Cricket API**](https://www.cricketapi.com/v5/docs/) | Provides cricket-related data, including scores and player information. | 💸 |
 | [**Sports Data API Providers**](https://sportsapi.com/api-directory/) | Reviews, coverage and prices from sports data providers. | **N/A** |
+| [**SportStatsAPI**](https://sportstatsapi.com/docs/) | Fixtures, live scores, standings and match data for 3,000+ competitions in 10 sports, free API key. | **N/A** |
 | [**TheSportsDB**](http://www.thesportsdb.com/) | Various sports events, results, players, teams and high quality artwork. | **N/A** |
 
 [⬆ Back to Table of Contents](#table-of-contents)
