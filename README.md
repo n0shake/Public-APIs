@@ -160,6 +160,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | [**DigiDates API**](https://digidates.de/en/)      | Rest API for date and time calculations.                    | ![Open Source](https://raw.githubusercontent.com/abhishekbanthia/Public-APIs/master/opensource.png) |
 | [**Holiday API**](https://holidayapi.pl/)          | Public holiday API service for several supported countries. | **N/A** |
 | [**OpenHolidays API**](https://www.openholidaysapi.org/) | Public and school holidays for European countries via an open REST API. | ![Open Source](https://raw.githubusercontent.com/abhishekbanthia/Public-APIs/master/opensource.png "Open Source") |
+| [**TodayTally**](https://todaytally.com/api) | Public holidays for 50+ countries, prayer times and city time zones API. | **N/A** |
 
 [⬆ Back to Table of Contents](#table-of-contents)
 ### Captcha
