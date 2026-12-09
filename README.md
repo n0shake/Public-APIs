@@ -529,7 +529,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | [**SSL-Checker**](https://ssl-checker.io/) | Python script with free API that collects SSL/TLS information from hosts with JSON/CSV export. | ![Open Source](https://raw.githubusercontent.com/abhishekbanthia/Public-APIs/master/opensource.png "Open Source") |
 | [**StackExchange**](https://api.stackexchange.com/) | The StackExchange API provides RESTful services to all the sites on the StackExchange domain. | **N/A** |
 | [**RestCountries**](https://restcountries.eu) | Get information about countries via a RESTful API. | **N/A** |
-| [**Tivrin**](https://tivrin.com/openapi.json) | Zero-auth OpenAPI 3.1 API for 600,000+ direct-employer open roles across 33,000+ companies, stated-salary benchmarks, SVG hiring badges, and 8 topic RSS feeds. | **N/A** |
+| [**Tivrin**](https://tivrin.com/openapi.json) | Zero-auth OpenAPI 3.1 API for 500,000+ direct-employer open roles across 34,000+ employers in 28 global markets, stated-salary benchmarks, SVG hiring badges, and remote & topic RSS/JSON feeds. | **N/A** |
 | [**Typeform**](https://developer.typeform.com/) | Typeform's APIs allow you to create and edit Typeform surveys, and retrieve survey responses on demand. | **N/A** |
 | [**Wallhaven**](https://wallhaven.cc/help/api) | A huge wallpaper library. | **N/A** |
 | [**Who Hosts This**](https://www.who-hosts-this.com/API) | Detect the hosting provider powering any website. | **N/A** |
