@@ -298,6 +298,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | API | Description | Open/Trial |
 | --- | ----------- | ---- |
 | [**Picatic**](http://developer.picatic.com/?utm_medium=web&utm_source=github&utm_campaign=public-apis%20repo&utm_content=abhishekbanthia) | Sell tickets directly from your app or website. | **N/A** |
+| [**SF Tech Events**](https://rynelabs.com/luma) | Upcoming San Francisco tech events from Luma as a free JSON feed. | **N/A** |
 
 [⬆ Back to Table of Contents](#table-of-contents)
 ### Face Recognition
