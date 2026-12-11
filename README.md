@@ -360,6 +360,8 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | [**Withings**](http://oauth.withings.com/api) | Access to data from Withings activity trackers and body measures. | **N/A** |
 
 [⬆ Back to Table of Contents](#table-of-contents)
+| [Health Vietnam](https://healthvietnam.com/en/ai-agent) | Evidence-based medical article search, knowledge graph, and 16 clinical calculators across 8 languages | Free |
+
 ### Google
 | API | Description | Open/Trial |
 | --- | ----------- | ---- |
