@@ -114,6 +114,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | [**EAN-Search**](https://www.ean-search.org/ean-database-api.html) | The EAN-Search API allows you to lookup products by EAN, UPC or GTIN barcode. | 💸 |
 | [**QR Code API**](https://fungenerators.com/api/qrcode/) | QR Code REST API. Can create QR code images or read existing images and return the contents. | `💸` |
 | [**QR Code Generator API**](https://docs.openqr.io/) | Static and Dynamic QR code generator API | `💸` |
+| [**SI5 Global**](https://global.si5.com.br/documentacao) | Product lookup by GTIN/EAN barcode: name, brand, photo, category and Brazilian NCM/CEST tax codes. Free tier with a daily quota. | Free tier |
 | [**Stakdek's QR Generator API**](https://api.stakdek.de/blog?id=1006) | Returns QR code image. Uses `python qrcode`. | **N/A** |
 
 [⬆ Back to Table of Contents](#table-of-contents)
