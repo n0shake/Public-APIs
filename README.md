@@ -305,6 +305,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | --- | ----------- | ---- |
 | [**Kairos**](https://www.kairos.com/) | Face recognition, emotion analysis and measuring engagement of people in images or videos for any mobile or web application. 30 Day Trial | 💸 |
 | [**Skybiometry**](https://www.skybiometry.com) | Face detection, emotional analysis, face grouping, recognition service and tagging the photo. | **N/A** |
+| [**VisaPhotos**](https://visaphotos.fly.dev/api-docs/) | Free visa photo compliance API. Check dimensions, DPI, file size, and face detection for 190+ countries. No auth required for read-only endpoints. | **N/A** |
 
 [⬆ Back to Table of Contents](#table-of-contents)
 ### File Storage and Manipulation
