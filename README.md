@@ -470,6 +470,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | API | Description | Open/Trial |
 | --- | ----------- | ---- |
 | [**COVID-19 Data**](https://github.com/M-Media-Group/Covid-19-API) | Get live and historical data regarding Coronavirus cases per country. | ![Open Source](https://raw.githubusercontent.com/abhishekbanthia/Public-APIs/master/opensource.png "Open Source") |
+| [**Drug Patent Cliffs**](https://cliffs.ghostreports.com/api?utm_source=n0shake-public-apis-cliffs) | US drug and biologic patent and exclusivity expiry dates, Paragraph IV filings and cliff dates from FDA files. | **N/A** |
 | [**Infermedica**](https://developer.infermedica.com/docs/introduction) | AI-based engine for patient triage and preliminary medical diagnosis. _v2_ | **N/A** |
 
 [⬆ Back to Table of Contents](#table-of-contents)
