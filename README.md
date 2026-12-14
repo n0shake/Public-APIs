@@ -168,6 +168,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | [**Anti-Captcha**](https://anti-captcha.com/apidoc) | Access to Anti-Captcha’s API. | **N/A** |
 | [**ProxyCrawl**](https://proxycrawl.com) | Crawl and scrape websites without the need for proxies, infrastructure or browsers. We solve captchas for you and prevent you being blocked while speeding up your development. | 💸 |
 | [**Google reCAPTCHA**](https://developers.google.com/recaptcha/intro?hl=en) | ReCAPTCHA lets you embed a CAPTCHA in your web pages in order to protect them against spam and other types of automated abuse. | **N/A** |
+| [**TrustCaptcha**](https://docs.trustcomponent.com/api/captcha/) | Fetch server-side verification results for proof-of-work checks on web forms. | 💸 |
 
 [⬆ Back to Table of Contents](#table-of-contents)
 ### Check-In
