@@ -471,6 +471,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | --- | ----------- | ---- |
 | [**COVID-19 Data**](https://github.com/M-Media-Group/Covid-19-API) | Get live and historical data regarding Coronavirus cases per country. | ![Open Source](https://raw.githubusercontent.com/abhishekbanthia/Public-APIs/master/opensource.png "Open Source") |
 | [**Infermedica**](https://developer.infermedica.com/docs/introduction) | AI-based engine for patient triage and preliminary medical diagnosis. _v2_ | **N/A** |
+| [**Post-Acute Care Data**](https://care.ghostreports.com/api?utm_source=n0shake-public-apis-care) | CMS data on US nursing homes, home health agencies and hospices: star ratings, inspections, staffing and fines. | **N/A** |
 
 [⬆ Back to Table of Contents](#table-of-contents)
 ### Miscellaneous
