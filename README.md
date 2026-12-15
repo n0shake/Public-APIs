@@ -671,6 +671,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | API | Description | Open/Trial |
 | --- | ----------- | ---- |
 | [**Amazon Product Advertising API**](http://docs.aws.amazon.com/AWSECommerceService/latest/DG/Welcome.html) | Get access to the data used by Amazon including items for sale, customer reviews, seller reviews, item search, product promotions, and more. | **N/A** |
+| [**CompsAPI**](https://compsapi.com/docs) | Sold eBay listings with up to 3 years of price history, accepted Best Offer prices, price stats and live listings, plus sold prices from 13 more resale marketplaces. | 💸 |
 
 [⬆ Back to Table of Contents](#table-of-contents)
 ### Science
