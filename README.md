@@ -730,6 +730,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | [**Untappd**](https://untappd.com/api/docs) | Untappd is a mobile web app that allows you to socially share beers that you're enjoying. | **N/A** |
 | [**YouTube**](https://developers.google.com/youtube/) | Add YouTube functionality to your sites and apps. | **N/A** |
 | [**Zomato**](https://developers.zomato.com/api) | Zomato APIs give you access to the freshest and most exhaustive information for over 1.5 million restaurants across 10,000 cities globally. | **N/A** |
+| [**Zumpo**](https://docs.zumpo.io/quickstart) | Schedule posts for connected social profiles and inspect delivery results for each destination. | Two connected accounts free. Live X publishing costs extra. |
 
 [⬆ Back to Table of Contents](#table-of-contents)
 ### Source Control
