@@ -132,6 +132,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | [**Bitcoin**](https://developer.bitcoin.org/) | Find useful resources, guides and reference material for developers. | **N/A** |
 | [**Bitcoincharts**](https://bitcoincharts.com/about/markets-api/) | You can use this API to include markets data in your websites, mobile apps or desktop applets. | **N/A** |
 | [**bitpay**](https://bitpay.com/developers) | A simple, RESTful API to the most powerful bitcoin infrastructure on the planet. | **N/A** |
+| [**Bitpont**](https://www.bitpont.com/developers/free-access/) | List GMX markets and read Hyperliquid order books without an API key. | **N/A** |
 | [**Block**](https://block.io/) | The most versatile and secure wallet for all your coins. | **N/A** |
 | [**BlockCypher**](https://www.blockcypher.com/) | BlockCypher is the infrastructure fabric for blockchain applications. | **N/A** |
 | [**BlockFacts.io**](https://blockfacts.io/) | Compliance-first digital asset data with REST and WebSocket API support. Real-time cryptocurrency data from multiple exchanges via a single unified API. SDKs for integration, rich historic tick data. | **N/A** |
