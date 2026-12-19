@@ -778,6 +778,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | [**Lyft**](https://www.lyft.com/developers) | Get real-time ETAs, availability, price estimates, ride status through the Lyft API. | **N/A** |
 | [**Postmen**](https://docs.postmen.com/) | Add shipping capability of FedEx, UPS, DHL, USPS and over 40 carriers worldwide. | **N/A** |
 | [**Ola**](https://developers.olacabs.com/) | Help your users find, book and track Ola rides with ease. Ola is India’s most popular cab booking app with availability of rides in more than 100 cities across India. | **N/A** |
+| [**Strong Tower Consulting Freight API**](https://strongtoweronline.com/api) | Free zero-auth CORS-enabled freight REST API (OpenAPI 3.1) and remote MCP endpoint for live USDOT/MC motor carrier vetting, commercial truck VIN decoding, U.S. EIA diesel fuel surcharge benchmarks, FMCSA state carrier census, and ANSI X12 freight EDI validation. | **N/A** |
 | [**Uber**](https://developer.uber.com/) | Uber provides API for customizing trip experiences, requesting rides, powering logistics, creating bots and so much more. | **N/A** |
 
 [⬆ Back to Table of Contents](#table-of-contents)
