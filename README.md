@@ -157,6 +157,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | API                                                | Description                                                 | Open/Trial |
 |----------------------------------------------------|-------------------------------------------------------------| ---- |
 | [**CalendarIndex**](https://www.calendarindex.com) | Worldwide Holidays and Working Days API.                    | **N/A** |
+| [**Data and APIs Public Holidays**](https://dataandapis.com/apis/public-holidays) | Public holidays by country and year, with long weekends and the next upcoming holiday. Free plan of 500 tokens a month, then paid plans. | 💸 |
 | [**DigiDates API**](https://digidates.de/en/)      | Rest API for date and time calculations.                    | ![Open Source](https://raw.githubusercontent.com/abhishekbanthia/Public-APIs/master/opensource.png) |
 | [**Holiday API**](https://holidayapi.pl/)          | Public holiday API service for several supported countries. | **N/A** |
 | [**OpenHolidays API**](https://www.openholidaysapi.org/) | Public and school holidays for European countries via an open REST API. | ![Open Source](https://raw.githubusercontent.com/abhishekbanthia/Public-APIs/master/opensource.png "Open Source") |
