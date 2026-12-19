@@ -202,6 +202,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | [**Sakari**](https://developer.sakari.io) | Send and Receive SMS to over 200+ countries around the world. Send one or one million messages from a single API call. | 💸 |
 | [**Telnyx**](https://developers.telnyx.com/) | Build Voice, SMS, Fax, Networking and Cellular IoT applications on a private, purpose-built global communications network. | 💸 |
 | [**The SMS Works**](https://thesmsworks.co.uk/sms-api) | The SMS Works provides a low-cost, reliable SMS API for developers. Pay only for delivered texts, all failed messages are refunded. | 💸 |
+| [**traxy**](https://traxy.ai/linkedin-mcp) | AI GTM engine and remote MCP server for B2B lead discovery, buying signals, and LinkedIn/email outreach. | 💸 |
 | [**Twilio**](https://www.twilio.com/solutions) | APIs for SMS, Voice, Video and more. | 💸 |
 
 [⬆ Back to Table of Contents](#table-of-contents)
