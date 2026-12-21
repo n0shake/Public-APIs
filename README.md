@@ -135,6 +135,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | [**Block**](https://block.io/) | The most versatile and secure wallet for all your coins. | **N/A** |
 | [**BlockCypher**](https://www.blockcypher.com/) | BlockCypher is the infrastructure fabric for blockchain applications. | **N/A** |
 | [**BlockFacts.io**](https://blockfacts.io/) | Compliance-first digital asset data with REST and WebSocket API support. Real-time cryptocurrency data from multiple exchanges via a single unified API. SDKs for integration, rich historic tick data. | **N/A** |
+| [**BTCMox**](https://www.btcmox.com/api-documentation/#public-research-api) | Estimate Bitcoin transaction fees and model crypto trading costs without an API key. | **N/A** |
 | [**Coinbase**](https://developers.coinbase.com/) | Coinbase APIs and developer tools make building bitcoin and blockchain apps much easier. | **N/A** |
 | [**CoinDesk**](http://www.coindesk.com/api/) | Bitcoin Price Index. | **N/A** |
 | [**Coingecko**](https://coingecko.com/en/api) | Free and Public Cryptocurrency API which you can use without an API key. | **N/A** |
