@@ -535,6 +535,8 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | [**WolframAlpha**](http://products.wolframalpha.com/api/) | Integrate top of the line computational knowledge into your applications through the WolframAlpha API. | 💸 |
 
 [⬆ Back to Table of Contents](#table-of-contents)
+| [**Xcelcor**](https://xcelcor.com/developers) | Security news and free checks: scam alerts, data breaches, exploited flaws, FTC-backed phone lookups, website checks and SPF/DKIM/DMARC email grading. Free read-only JSON API and MCP server. | **N/A** |
+
 ### Movies
 | API | Description | Open/Trial |
 | --- | ----------- | ---- |
