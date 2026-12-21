@@ -358,8 +358,10 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | [**Strava**](https://strava.github.io/api/) | API for accessing and managing data about athletes, activities and segments. | **N/A** |
 | [**VeganCheck**](https://jokenetwork.de/vegancheck-api) | API that provides a couple of information about a food or non-food product based on its EAN/UPC code. | ![Open Source](https://raw.githubusercontent.com/abhishekbanthia/Public-APIs/master/opensource.png "Open Source") |
 | [**Withings**](http://oauth.withings.com/api) | Access to data from Withings activity trackers and body measures. | **N/A** |
+| [**Health Vietnam**](https://healthvietnam.com/en/ai-agent) | Evidence-based medical article search, knowledge graph, 60 clinical calculators, and 52 health quizzes across 8 languages | **Free** |
 
 [⬆ Back to Table of Contents](#table-of-contents)
+
 ### Google
 | API | Description | Open/Trial |
 | --- | ----------- | ---- |
