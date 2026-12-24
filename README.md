@@ -779,6 +779,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | [**Postmen**](https://docs.postmen.com/) | Add shipping capability of FedEx, UPS, DHL, USPS and over 40 carriers worldwide. | **N/A** |
 | [**Ola**](https://developers.olacabs.com/) | Help your users find, book and track Ola rides with ease. Ola is India’s most popular cab booking app with availability of rides in more than 100 cities across India. | **N/A** |
 | [**Uber**](https://developer.uber.com/) | Uber provides API for customizing trip experiences, requesting rides, powering logistics, creating bots and so much more. | **N/A** |
+| [**Vehicle Imagery API**](https://vehicleimagery.com/documentation) | Studio images of cars by brand, model, year, trim, factory paint color and camera view. | 💸 |
 
 [⬆ Back to Table of Contents](#table-of-contents)
 ### URL Shorteners
