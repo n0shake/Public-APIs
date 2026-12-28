@@ -774,6 +774,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | [**AfterShip**](https://www.aftership.com/docs/api/4/overview) | Provides multi-carrier shipment tracking APIs. | **N/A** |
 | [**CarsXE API**](https://api.carsxe.com/) | Get access to millions of vehicle records, specs, ownership costs and market values. | 💸 |
 | [**Edmunds**](http://developer.edmunds.com/) | A dataset containing all the car makes. | **N/A** |
+| [**HDASHER Filter Cross-Reference**](https://www.dasherfilter.com/developers/) | Free read-only automotive filter OE and aftermarket cross-reference API (1,014 SKUs, JSON/CSV, OpenAPI 3.1). | **N/A** |
 | [**HyperTrack**](https://docs.hypertrack.com) | Build applications that track the movement of your business. | 💸 |
 | [**Lyft**](https://www.lyft.com/developers) | Get real-time ETAs, availability, price estimates, ride status through the Lyft API. | **N/A** |
 | [**Postmen**](https://docs.postmen.com/) | Add shipping capability of FedEx, UPS, DHL, USPS and over 40 carriers worldwide. | **N/A** |
