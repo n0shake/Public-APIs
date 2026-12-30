@@ -651,6 +651,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 ### Product
 | API | Description | Open/Trial |
 | --- | ----------- | ---- |
+| [**Altworthy**](https://altworthy.com/agents) | Find alternatives to Big Tech apps and check who owns them via MCP. | **N/A** |
 | [**Product Hunt**](https://api.producthunt.com/v2/docs) | The best new products, every day. | **N/A** |
 
 [⬆ Back to Table of Contents](#table-of-contents)
