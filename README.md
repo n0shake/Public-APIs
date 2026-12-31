@@ -765,6 +765,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | --- | ----------- | ---- |
 | [**ExtendsClass**](https://extendsclass.com/fake-api.html) | Collection of free REST APIs designed to help web developers with prototyping. | **N/A** |
 | [**Faker API**](https://fakerapi.it) | Collection of completely free APIs that helps web developers and web designers with generating fake data. | **N/A** |
+| [**Jobs API**](https://thejobsapi.com/docs#us-preview) | Test job search filters and pagination with a daily sample of 500 US job postings, without an API key. | 💸 |
 
 [⬆ Back to Table of Contents](#table-of-contents)
 ### Transportation
