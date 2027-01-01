@@ -150,6 +150,7 @@ This is an attempt to categorise different APIs scoured from the web which make 
 | [**Poloniex**](https://poloniex.com/support/api/) | US based digital asset exchange. | **N/A** |
 | [**ShapeShift.io**](https://shapeshift.io/) | Exchange between cryptocurrencies without an account. Well documented API for easy use. | **N/A** |
 | [**Technical Analysis**](https://technical-analysis-api.com) | Cryptocurrency prices, technical analysis and sentiment detection. | **N/A** |
+| [**XMRList**](https://xmrlist.com/api) | Businesses that accept Monero, exchanges that list it, network fees and security advisories. No API key. | **N/A** |
 
 
 [⬆ Back to Table of Contents](#table-of-contents)
